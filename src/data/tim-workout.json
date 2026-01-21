@@ -1,0 +1,328 @@
+{
+  "name": "Tim's Workout Plan",
+  "person": "Tim",
+  "days": [
+    {
+      "id": "day1",
+      "dayOfWeek": "Monday",
+      "name": "Day 1 – Push",
+      "focus": "Chest, Shoulders, Triceps",
+      "color": "#ef4444",
+      "exercises": [
+        {
+          "id": "ex1-1",
+          "name": "Barbell / Dumbbell Bench Press",
+          "targetMuscles": "Chest (front)",
+          "equipment": "Flat bench",
+          "sets": 4,
+          "reps": "8-10",
+          "restTime": 90
+        },
+        {
+          "id": "ex1-2",
+          "name": "Incline DB Press / Inclined Chest Press Machine",
+          "targetMuscles": "Upper Chest",
+          "equipment": "Adjustable bench / machine",
+          "sets": 3,
+          "reps": "10-12",
+          "restTime": 90
+        },
+        {
+          "id": "ex1-3",
+          "name": "Seated DB Shoulder Press / Isolated Shoulder Press Machine",
+          "targetMuscles": "Front / Lateral Delts",
+          "equipment": "Dumbbells / machine",
+          "sets": 3,
+          "reps": "10-12",
+          "restTime": 90
+        },
+        {
+          "id": "ex1-4",
+          "name": "Lateral Raise Machine",
+          "targetMuscles": "Lateral Delts",
+          "equipment": "Machine",
+          "sets": 3,
+          "reps": "12-15",
+          "restTime": 60
+        },
+        {
+          "id": "ex1-5",
+          "name": "Cable Pushdowns / Dips Station",
+          "targetMuscles": "Triceps",
+          "equipment": "Cable / Dips",
+          "sets": 3,
+          "reps": "12-15",
+          "restTime": 60
+        },
+        {
+          "id": "ex1-6",
+          "name": "Lat Pulldown Machine",
+          "targetMuscles": "Lats",
+          "equipment": "Machine",
+          "sets": 3,
+          "reps": "12-15",
+          "restTime": 90
+        }
+      ]
+    },
+    {
+      "id": "day2",
+      "dayOfWeek": "Tuesday",
+      "name": "Day 2 – Pull",
+      "focus": "Back, Biceps, Rear Delts",
+      "color": "#3b82f6",
+      "exercises": [
+        {
+          "id": "ex2-1",
+          "name": "Lat Pulldown Machine",
+          "targetMuscles": "Lats",
+          "equipment": "Machine",
+          "sets": 4,
+          "reps": "8-10",
+          "restTime": 90
+        },
+        {
+          "id": "ex2-2",
+          "name": "Seated Row / Low Row Machine",
+          "targetMuscles": "Mid Back",
+          "equipment": "Machine",
+          "sets": 3,
+          "reps": "10-12",
+          "restTime": 90
+        },
+        {
+          "id": "ex2-3",
+          "name": "T-Bar / Barbell Row",
+          "targetMuscles": "Mid / Upper Back",
+          "equipment": "Barbell / T-bar",
+          "sets": 3,
+          "reps": "10-12",
+          "restTime": 90
+        },
+        {
+          "id": "ex2-4",
+          "name": "Face Pulls (Cable)",
+          "targetMuscles": "Rear Delts / Upper Back",
+          "equipment": "Cable",
+          "sets": 3,
+          "reps": "12-15",
+          "restTime": 60
+        },
+        {
+          "id": "ex2-5",
+          "name": "Preacher Curl Station / Dumbbell Curls",
+          "targetMuscles": "Biceps",
+          "equipment": "Machine / DB",
+          "sets": 3,
+          "reps": "12-15",
+          "restTime": 60
+        }
+      ]
+    },
+    {
+      "id": "day3",
+      "dayOfWeek": "Wednesday",
+      "name": "Day 3 – Legs (Quads Focus)",
+      "focus": "Quads, Hamstrings, Glutes, Calves, Core",
+      "color": "#10b981",
+      "exercises": [
+        {
+          "id": "ex3-1",
+          "name": "Squat Rack / Hack Squat Machine",
+          "targetMuscles": "Quads",
+          "equipment": "Barbell / Machine",
+          "sets": 4,
+          "reps": "8-10",
+          "restTime": 120
+        },
+        {
+          "id": "ex3-2",
+          "name": "Romanian Deadlift (light)",
+          "targetMuscles": "Hamstrings / Glutes",
+          "equipment": "Barbell / Dumbbells",
+          "sets": 3,
+          "reps": "10-12",
+          "restTime": 90
+        },
+        {
+          "id": "ex3-3",
+          "name": "Leg Press Machine",
+          "targetMuscles": "Quads / Glutes",
+          "equipment": "Machine",
+          "sets": 3,
+          "reps": "12-15",
+          "restTime": 90
+        },
+        {
+          "id": "ex3-4",
+          "name": "Lying or Seated Leg Curl",
+          "targetMuscles": "Hamstrings",
+          "equipment": "Machine",
+          "sets": 3,
+          "reps": "12-15",
+          "restTime": 60
+        },
+        {
+          "id": "ex3-5",
+          "name": "Seated Calf Raise",
+          "targetMuscles": "Calves",
+          "equipment": "Machine",
+          "sets": 4,
+          "reps": "15-20",
+          "restTime": 60
+        },
+        {
+          "id": "ex3-6",
+          "name": "Ab Crunch / Hanging Leg Raises",
+          "targetMuscles": "Core",
+          "equipment": "Machine / Bodyweight",
+          "sets": 3,
+          "reps": "15-20",
+          "restTime": 60
+        }
+      ]
+    },
+    {
+      "id": "day4",
+      "dayOfWeek": "Thursday",
+      "name": "Day 4 – Rest",
+      "focus": "Recovery",
+      "color": "#6b7280",
+      "exercises": []
+    },
+    {
+      "id": "day5",
+      "dayOfWeek": "Friday",
+      "name": "Day 5 – Upper",
+      "focus": "Chest, Back, Shoulders, Arms",
+      "color": "#8b5cf6",
+      "exercises": [
+        {
+          "id": "ex5-1",
+          "name": "Incline DB Press / Inclined Chest Press Machine",
+          "targetMuscles": "Chest",
+          "equipment": "Bench / Machine",
+          "sets": 3,
+          "reps": "10-12",
+          "restTime": 90
+        },
+        {
+          "id": "ex5-2",
+          "name": "Cable Fly / Pec Deck Machine",
+          "targetMuscles": "Chest",
+          "equipment": "Cable / Machine",
+          "sets": 3,
+          "reps": "12-15",
+          "restTime": 60
+        },
+        {
+          "id": "ex5-3",
+          "name": "Seated Row / Seated Cable Row",
+          "targetMuscles": "Back",
+          "equipment": "Machine",
+          "sets": 3,
+          "reps": "10-12",
+          "restTime": 90
+        },
+        {
+          "id": "ex5-4",
+          "name": "Rear Delts: Lateral Raise Machine",
+          "targetMuscles": "Rear Delts",
+          "equipment": "Machine",
+          "sets": 3,
+          "reps": "12-15",
+          "restTime": 60
+        },
+        {
+          "id": "ex5-5",
+          "name": "Preacher / Dumbbell Curls",
+          "targetMuscles": "Biceps",
+          "equipment": "Machine / DB",
+          "sets": 3,
+          "reps": "12-15",
+          "restTime": 60
+        },
+        {
+          "id": "ex5-6",
+          "name": "Rope Pushdowns / Dips Station",
+          "targetMuscles": "Triceps",
+          "equipment": "Cable / Dips",
+          "sets": 3,
+          "reps": "12-15",
+          "restTime": 60
+        }
+      ]
+    },
+    {
+      "id": "day6",
+      "dayOfWeek": "Saturday",
+      "name": "Day 6 – Lower (Posterior + Deadlift)",
+      "focus": "Hamstrings, Glutes, Posterior Chain, Core",
+      "color": "#f59e0b",
+      "exercises": [
+        {
+          "id": "ex6-1",
+          "name": "Classic Deadlift (Barbell)",
+          "targetMuscles": "Posterior Chain",
+          "equipment": "Barbell",
+          "sets": 4,
+          "reps": "6-8",
+          "restTime": 120
+        },
+        {
+          "id": "ex6-2",
+          "name": "Hip Thrust Machine / RDL (light)",
+          "targetMuscles": "Glutes / Hamstrings",
+          "equipment": "Machine / DB",
+          "sets": 3,
+          "reps": "10-12",
+          "restTime": 90
+        },
+        {
+          "id": "ex6-3",
+          "name": "Bulgarian Split Squats / Hack Squat Machine",
+          "targetMuscles": "Quads / Glutes",
+          "equipment": "DB / Machine",
+          "sets": 3,
+          "reps": "10-12",
+          "restTime": 90
+        },
+        {
+          "id": "ex6-4",
+          "name": "Seated Calf Raise",
+          "targetMuscles": "Calves",
+          "equipment": "Machine",
+          "sets": 4,
+          "reps": "15-20",
+          "restTime": 60
+        },
+        {
+          "id": "ex6-5",
+          "name": "Ab Crunch / Hanging Leg Raises",
+          "targetMuscles": "Core",
+          "equipment": "Machine / Bodyweight",
+          "sets": 3,
+          "reps": "15-20",
+          "restTime": 60
+        },
+        {
+          "id": "ex6-6",
+          "name": "Optional: Adductor / Abductor",
+          "targetMuscles": "Inner / Outer Thigh",
+          "equipment": "Machine",
+          "sets": 3,
+          "reps": "12-15",
+          "restTime": 60
+        }
+      ]
+    },
+    {
+      "id": "day7",
+      "dayOfWeek": "Sunday",
+      "name": "Day 7 – Rest",
+      "focus": "Recovery",
+      "color": "#6b7280",
+      "exercises": []
+    }
+  ]
+}
